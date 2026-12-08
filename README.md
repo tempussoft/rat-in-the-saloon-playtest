@@ -5,7 +5,7 @@ Closed test builds. Each build runs for a limited time and stops opening after t
 
 ## İndir / Download
 
-**📱 Android:** [Buraya dokun, APK insin / Tap here to download the APK](https://github.com/tempussoft/rat-in-the-saloon-playtest/releases/latest/download/RatInTheSaloon-Android.apk) (328 MB). Instagram, TikTok ya da X içinden açtıysan önce ⋮ → *Chrome'da aç*. / Opened from Instagram, TikTok or X? Use ⋮ → *Open in Chrome* first.
+**📱 Android:** [Buraya dokun, APK insin / Tap here to download the APK](https://github.com/tempussoft/rat-in-the-saloon-playtest/releases/latest/download/RatInTheSaloon-Android.apk) (165 MB). Instagram, TikTok ya da X içinden açtıysan önce ⋮ → *Chrome'da aç*. / Opened from Instagram, TikTok or X? Use ⋮ → *Open in Chrome* first.
 
 En son sürüm: **[Releases](../../releases/latest)** sayfasından işletim sistemine uygun zip'i indir.
 Latest build: grab the zip for your system from **[Releases](../../releases/latest)**.
